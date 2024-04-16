@@ -31,5 +31,15 @@ To use the Music Streaming Website, simply click on the following link : [Beatst
 ##  Screenshots
 ## Desktop View
 ### Homepage
+![DesktopHomepageSS](https://github.com/ALANAGAMAHITHASARANYA/MusicAppFullStackInternship/assets/147422156/7f2413fc-6cb5-49b2-9a86-acd9e8ea20ae)
+
+## Search Results 
+
+![DesktopSearchresult](https://github.com/ALANAGAMAHITHASARANYA/MusicAppFullStackInternship/assets/147422156/6eeb9c99-025b-4b02-9926-1ed7e297f3a0)
+
+## Playlist
+
+![DesktopPlaylist](https://github.com/ALANAGAMAHITHASARANYA/MusicAppFullStackInternship/assets/147422156/b8443c0b-77de-4302-af29-4ec39aff85bf)
+
 
 
